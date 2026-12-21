@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.log*
+*.session*
+*state*.json
+*.bak*
+.chart_url
+chart.png
+report.json
